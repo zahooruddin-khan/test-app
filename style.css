@@ -1,0 +1,12 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: sans-serif;
+}
+h1{
+    padding: 10px;
+}
+button{
+    padding: 16px 20px;
+    background: red;
+}
